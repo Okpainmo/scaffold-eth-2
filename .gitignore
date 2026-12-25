@@ -9,8 +9,8 @@ node_modules
 !.yarn/sdks
 !.yarn/versions
 .eslintcache
-.vscode/**
 .DS_Store
 subgraph/build/*
 subgraph/generated/*
 subgraph/graph-node/data/*
+config.bat
